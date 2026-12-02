@@ -1,42 +1,31 @@
-## Hi there 👋
-# Hi there, I'm Raushan Prakash 👋
+# Hi, I'm Raushan Prakash 👋
 
-Passionate developer who loves building web apps
+**Python Web Developer** | 📍 [City, India] | 🟢 Open to work
 
----
+I build web applications with Python, Flask, and Django.
+Currently strengthening my skills in [DSA / REST APIs / deployment].
 
-### 🛠️ Skills & Technologies
+## 🚀 Featured Projects
 
-**Frontend**
+| Project | What it does | Tech |
+|---|---|---|
+| [Bihar B2B Tours](https://github.com/HieeJerry/bihar_b2b_tours) | [One line: who it's for and what it does] | Python, [Django/Flask], SQL |
+| [Weather App](https://github.com/HieeJerry/weather-app) | [One line] | Python, [API used] |
+| [Auto-Swipe](https://github.com/HieeJerry/Auto-swipe) | [One line] | Kotlin |
+| [Python with DSA](https://github.com/HieeJerry/python-with-DSA) | Data structures and algorithms practice in Python | Python |
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+## 🛠 Skills
 
-**Backend**
+**Frontend:** ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+**Backend:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
 
-**Database**
+**Database & Tools:** ![MySQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+## 📊 GitHub Stats
 
----
+![Stats](https://github-readme-stats.vercel.app/api?username=HieeJerry&show_icons=true&theme=dark)
 
-### 📊 GitHub Stats
+## 📫 Let's Connect
 
-![Raushan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=HieeJerry&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HieeJerry&layout=compact&theme=default&hide_border=true)
-
----
-
-### 🔗 Connect with me
-
-[![GitHub](https://img.shields.io/badge/GitHub-HieeJerry-181717?style=flat-square&logo=github)](https://github.com/HieeJerry)
-
----
-
-*Thanks for visiting my profile!* 😊
+[LinkedIn](https://linkedin.com/in/your-id) • [Email](mailto:you@example.com) • [Portfolio](https://your-site.com)
