@@ -9,9 +9,9 @@ Currently strengthening my skills in [DSA / REST APIs / deployment].
 
 | Project | What it does | Tech |
 |---|---|---|
-| [Bihar B2B Tours](https://github.com/HieeJerry/bihar_b2b_tours) | [One line: who it's for and what it does] | Python, [Django/Flask], SQL |
-| [Weather App](https://github.com/HieeJerry/weather-app) | [One line] | Python, [API used] |
-| [Auto-Swipe](https://github.com/HieeJerry/Auto-swipe) | [One line] | Kotlin |
+| [Bihar B2B Tours](https://github.com/HieeJerry/bihar_b2b_tours) | Live website: uruvelajourneys.com | Python, [Django/Flask], SQL |
+| [Weather App](https://github.com/HieeJerry/weather-app) | check for weather for the specific loaction | Python, [API used] |
+| [Auto-Swipe](https://github.com/HieeJerry/Auto-swipe) | Android app: Auto swipe reels/ads in youtube and instagram  | Kotlin |
 | [Python with DSA](https://github.com/HieeJerry/python-with-DSA) | Data structures and algorithms practice in Python | Python |
 
 ## 🛠 Skills
